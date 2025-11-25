@@ -1,0 +1,796 @@
+[
+    {
+        "id": "1",
+        "tenHocSinh": "Vũ Hoàng Dương",
+        "maHocSinh": "3138",
+        "lop": "14 LR",
+        "tongDiem": 59,
+        "tongHeSo": 100,
+        "diemTrungBinh": 0.837,
+        "chiTiet": [
+            {
+                "stt": "6 TS",
+                "noiDung": "Ngả cơn tủi hậu MLT (dãi lột + cơi) (laze)**",
+                "diem": 50,
+                "heSo": 100,
+                "tyLe": 0.72
+            },
+            {
+                "stt": "8 TT",
+                "noiDung": "Quay đô moi",
+                "diem": 8,
+                "heSo": 100,
+                "tyLe": 0.12
+            }
+        ]
+    },
+    {
+        "id": "2",
+        "tenHocSinh": "Hạ Thị Thúy",
+        "maHocSinh": "0313",
+        "tongDiem": 104,
+        "tongHeSo": null,
+        "diemTrungBinh": 1.479,
+        "chiTiet": [
+            {
+                "stt": "1 C",
+                "noiDung": "AMKT+ SD cạp chính",
+                "diem": 27,
+                "heSo": 100,
+                "tyLe": 0.38
+            },
+            {
+                "stt": "19 LR",
+                "noiDung": "Dọ đọc + giãng *",
+                "diem": 7,
+                "heSo": 100,
+                "tyLe": 0.09
+            },
+            {
+                "stt": "4 LR",
+                "noiDung": "Lấy dầu tra cạp (sd lè +2 túi hậu + moi) SD 4ễ chấp đúng",
+                "diem": 34,
+                "heSo": 100,
+                "tyLe": 0.48
+            },
+            {
+                "stt": "3 TT",
+                "noiDung": "Dành số bỏ + soan hãng thay thân",
+                "diem": 9,
+                "heSo": 100,
+                "tyLe": 0.13
+            },
+            {
+                "stt": "2 TT",
+                "noiDung": "AMKT đập túi chèo",
+                "diem": 3,
+                "heSo": 100,
+                "tyLe": 0.04
+            },
+            {
+                "stt": "1 TT",
+                "noiDung": "AMKT + SD2 TT + bộc tách ghi dẫy bỏ bước",
+                "diem": 12,
+                "heSo": 100,
+                "tyLe": 0.17
+            },
+            {
+                "stt": "1 TS",
+                "noiDung": "AMKT TS (CD ngã tủi )+ bộc tách ghi dẫy bỏ bước",
+                "diem": 13,
+                "heSo": 100,
+                "tyLe": 0.18
+            }
+        ]
+    },
+    {
+        "id": "3",
+        "tenHocSinh": "Nguyễn Thị Hà Thu",
+        "maHocSinh": "3299",
+        "tongDiem": 63,
+        "tongHeSo": null,
+        "diemTrungBinh": 0.892,
+        "chiTiet": [
+            {
+                "stt": "16 TT",
+                "noiDung": "Ghim HC miệng túi chèo (lót liền) (1 bên ghim moi)",
+                "diem": 32,
+                "heSo": 100,
+                "tyLe": 0.46
+            },
+            {
+                "stt": "15 TT",
+                "noiDung": "Chấp 2 là miệng túi chèo + mi lẽ miệng túi",
+                "diem": 30,
+                "heSo": 100,
+                "tyLe": 0.44
+            }
+        ]
+    },
+    {
+        "id": "4",
+        "tenHocSinh": "Nguyễn Thu Dũng",
+        "maHocSinh": "3234",
+        "tongDiem": 35,
+        "tongHeSo": null,
+        "diemTrungBinh": 0.506,
+        "chiTiet": []
+    },
+    {
+        "id": "5",
+        "tenHocSinh": "Nguyễn Thị Thảo",
+        "maHocSinh": "3314",
+        "tongDiem": 56,
+        "tongHeSo": null,
+        "diemTrungBinh": 0.799,
+        "chiTiet": [
+            {
+                "stt": "4 C",
+                "noiDung": "Lá 1 điểm cạp lót + bộc tách cạp lót",
+                "diem": 6,
+                "heSo": 100,
+                "tyLe": 0.09
+            },
+            {
+                "stt": "10 TT",
+                "noiDung": "AMKT lót túi chèo + kẽ dấp túi chèo to + ghim canh đấp",
+                "diem": 18,
+                "heSo": 100,
+                "tyLe": 0.26
+            },
+            {
+                "stt": "5 TS",
+                "noiDung": "Chiết ty TS (2) M1kim",
+                "diem": 11,
+                "heSo": 100,
+                "tyLe": 0.16
+            }
+        ]
+    },
+    {
+        "id": "6",
+        "tenHocSinh": "Trịnh Thị Thủy",
+        "maHocSinh": "3144",
+        "tongDiem": 46,
+        "tongHeSo": null,
+        "diemTrungBinh": 0.648,
+        "chiTiet": [
+            {
+                "stt": "11 TT",
+                "noiDung": "Lồi HC túi chèo + kẽ dấp túi chèo nhỏ",
+                "diem": 15,
+                "heSo": 100,
+                "tyLe": 0.21
+            },
+            {
+                "stt": "8 TS",
+                "noiDung": "Mi lẽ cơi trên + Chấn nganh trệ (2 túi )**",
+                "diem": 34,
+                "heSo": 100,
+                "tyLe": 0.49
+            },
+            {
+                "stt": "18 TS",
+                "noiDung": "Lộn miệng túi hãu *",
+                "diem": 7,
+                "heSo": 100,
+                "tyLe": 0.1
+            }
+        ]
+    },
+    {
+        "id": "7",
+        "tenHocSinh": "Nguyễn Thị Mai",
+        "maHocSinh": "moi",
+        "tongDiem": 29,
+        "tongHeSo": null,
+        "diemTrungBinh": 0.409,
+        "chiTiet": [
+            {
+                "stt": "12 TS",
+                "noiDung": "Lộng que + Ghim lót túi vào chấn cạp",
+                "diem": 15,
+                "heSo": 100,
+                "tyLe": 0.22
+            },
+            {
+                "stt": "11 TS",
+                "noiDung": "Điều 2 canh lót túi hãu vài lót nhỏm*",
+                "diem": 30,
+                "heSo": 100,
+                "tyLe": 0.43
+            }
+        ]
+    },
+    {
+        "id": "8",
+        "tenHocSinh": "Phạm Thị Dịu",
+        "maHocSinh": "3330",
+        "tongDiem": 69,
+        "tongHeSo": null,
+        "diemTrungBinh": 0.981,
+        "chiTiet": [
+            {
+                "stt": "4 TS",
+                "noiDung": "kẽ dấp túi hãu",
+                "diem": 16,
+                "heSo": 100,
+                "tyLe": 0.23
+            },
+            {
+                "stt": "7 TT",
+                "noiDung": "Chấp moi + mi lẽ moi ngãn",
+                "diem": 12,
+                "heSo": 100,
+                "tyLe": 0.18
+            },
+            {
+                "stt": "13 C",
+                "noiDung": "Lá rẽ đường cạn cạp chính (2 mảnh)",
+                "diem": 3,
+                "heSo": 100,
+                "tyLe": 0.04
+            },
+            {
+                "stt": "14 C",
+                "noiDung": "Lá rẽ đường cạn cạp lót (2 mảnh)",
+                "diem": 3,
+                "heSo": 100,
+                "tyLe": 0.04
+            },
+            {
+                "stt": "15 C",
+                "noiDung": "Lá rẽ đường cạn cạp chính lót",
+                "diem": 3,
+                "heSo": 100,
+                "tyLe": 0.04
+            },
+            {
+                "stt": "15 LR",
+                "noiDung": "VSCN tầy bẩn.v",
+                "diem": 11,
+                "heSo": 100,
+                "tyLe": 0.15
+            },
+            {
+                "stt": "9 TT",
+                "noiDung": "Got + lộn đổ moi cong",
+                "diem": 6,
+                "heSo": 100,
+                "tyLe": 0.08
+            },
+            {
+                "stt": "18 LR",
+                "noiDung": "Nhất xo",
+                "diem": 16,
+                "heSo": 100,
+                "tyLe": 0.23
+            },
+            {
+                "stt": "10 TS",
+                "noiDung": "kẽ dấp túi hãu",
+                "diem": 9,
+                "heSo": 100,
+                "tyLe": 0.12
+            },
+            {
+                "stt": "13 TT",
+                "noiDung": "Lơn HC lót túi chèo",
+                "diem": 6,
+                "heSo": 100,
+                "tyLe": 0.08
+            },
+            {
+                "stt": "20 TT",
+                "noiDung": "Lá HC đổ moi",
+                "diem": 4,
+                "heSo": 100,
+                "tyLe": 0.06
+            },
+            {
+                "stt": "2 C",
+                "noiDung": "AMKT+ SD lót 1 khúc",
+                "diem": 7,
+                "heSo": 100,
+                "tyLe": 0.1
+            },
+            {
+                "stt": "22 TT",
+                "noiDung": "Lá gấp đổi lá đổ moi",
+                "diem": 3,
+                "heSo": 100,
+                "tyLe": 0.04
+            }
+        ]
+    },
+    {
+        "id": "9",
+        "tenHocSinh": "Lưu Thị Hương Giang",
+        "maHocSinh": "3137",
+        "tongDiem": 45,
+        "tongHeSo": null,
+        "diemTrungBinh": 0.649,
+        "chiTiet": [
+            {
+                "stt": "12 LR",
+                "noiDung": "Chấp đốc quấn (chơn số)",
+                "diem": 39,
+                "heSo": 100,
+                "tyLe": 0.55
+            },
+            {
+                "stt": "21 TT",
+                "noiDung": "Vắt cơi quấn TT (1 bên vắt trẹ, 1 bên vắt sau mi lè (1))",
+                "diem": 7,
+                "heSo": 100,
+                "tyLe": 0.1
+            }
+        ]
+    },
+    {
+        "id": "10",
+        "tenHocSinh": "Đỗ Thị Kiều Trang",
+        "maHocSinh": "KT",
+        "tongDiem": 76,
+        "tongHeSo": null,
+        "diemTrungBinh": 1.083,
+        "chiTiet": [
+            {
+                "stt": "8 C",
+                "noiDung": "Mi lẽ sống cạp + lộn 1 dấu cạp",
+                "diem": 15,
+                "heSo": 100,
+                "tyLe": 0.21
+            },
+            {
+                "stt": "5 LR",
+                "noiDung": "Tra khố tay lá viên sổ cạp",
+                "diem": 53,
+                "heSo": 100,
+                "tyLe": 0.76
+            },
+            {
+                "stt": "6 C",
+                "noiDung": "Can 1 điểm dấu cạp chính lót (chơn số)",
+                "diem": 8,
+                "heSo": 100,
+                "tyLe": 0.11
+            }
+        ]
+    },
+    {
+        "id": "11",
+        "tenHocSinh": "Nguyễn Thị Phương",
+        "maHocSinh": "1723",
+        "tongDiem": 61,
+        "tongHeSo": null,
+        "diemTrungBinh": 0.864,
+        "chiTiet": [
+            {
+                "stt": "2 TS",
+                "noiDung": "Vắt số dấp túi hậu",
+                "diem": 5,
+                "heSo": 100,
+                "tyLe": 0.08
+            },
+            {
+                "stt": "3 TS",
+                "noiDung": "Nhật vắt trẹ",
+                "diem": 5,
+                "heSo": 100,
+                "tyLe": 0.08
+            },
+            {
+                "stt": "17 LR",
+                "noiDung": "Ghim chấp nhãn đọc",
+                "diem": 6,
+                "heSo": 100,
+                "tyLe": 0.08
+            },
+            {
+                "stt": "8 LR",
+                "noiDung": "Vắt dấu",
+                "diem": 26,
+                "heSo": 100,
+                "tyLe": 0.38
+            },
+            {
+                "stt": "7 LR",
+                "noiDung": "Vắt số gấu",
+                "diem": 17,
+                "heSo": 100,
+                "tyLe": 0.25
+            }
+        ]
+    },
+    {
+        "id": "12",
+        "tenHocSinh": "Lương Văn Đại",
+        "maHocSinh": "Lã) (1532)",
+        "tongDiem": 93,
+        "tongHeSo": null,
+        "diemTrungBinh": 1.31,
+        "chiTiet": [
+            {
+                "stt": "13 LR",
+                "noiDung": "Lá thành phẩm (là ly = là đọc + giãng) quấn dẫi (CL vải khô lì)",
+                "diem": 62,
+                "heSo": 100,
+                "tyLe": 0.89
+            },
+            {
+                "stt": "14 LR",
+                "noiDung": "Lá cap = là móng (quấn có túi chèo = có túi hậu thật) (1 CL vải nhiên)**",
+                "diem": 31,
+                "heSo": 50,
+                "tyLe": 0.22
+            }
+        ]
+    },
+    {
+        "id": "13",
+        "tenHocSinh": "Lưu Văn Luân",
+        "maHocSinh": "3333",
+        "tongDiem": 31,
+        "tongHeSo": null,
+        "diemTrungBinh": 0.224,
+        "chiTiet": [
+            {
+                "stt": "10 LR",
+                "noiDung": "Cấn trên máy+ thừa 1 khúy dấu cạp (dấu bằng)",
+                "diem": 7,
+                "heSo": 100,
+                "tyLe": 0.1
+            },
+            {
+                "stt": "18 C",
+                "noiDung": "SD 2 dấu cạp",
+                "diem": 8,
+                "heSo": 100,
+                "tyLe": 0.12
+            },
+            {
+                "stt": "19 C",
+                "noiDung": "Đóng móc 2 dấu cạp (2 bộ) (đóng bằng máy)",
+                "diem": 19,
+                "heSo": 100,
+                "tyLe": 0.27
+            },
+            {
+                "stt": "11 LR",
+                "noiDung": "SD+ 4 đinh cúc cạp",
+                "diem": 9,
+                "heSo": 100,
+                "tyLe": 0.13
+            },
+            {
+                "stt": "12 LR",
+                "noiDung": "Bọ đính (1) + bọ moi (1) + chấn moi (1)",
+                "diem": 9,
+                "heSo": 100,
+                "tyLe": 0.13
+            }
+        ]
+    },
+    {
+        "id": "14",
+        "tenHocSinh": "Đặng Việt Hưng",
+        "maHocSinh": "3310",
+        "tongDiem": 53,
+        "tongHeSo": null,
+        "diemTrungBinh": 0.759,
+        "chiTiet": [
+            {
+                "stt": "12 C",
+                "noiDung": "Quay dấu cạp trái + gỡ lót viên + gỡ quấn sau tra cạp",
+                "diem": 12,
+                "heSo": 100,
+                "tyLe": 0.17
+            },
+            {
+                "stt": "6 LR",
+                "noiDung": "Mi HC cạp chính (bổ viên)",
+                "diem": 61,
+                "heSo": 100,
+                "tyLe": 0.87
+            },
+            {
+                "stt": "9 LR",
+                "noiDung": "Ghim cụm nhấn vào đọc quấn",
+                "diem": 8,
+                "heSo": 100,
+                "tyLe": 0.12
+            }
+        ]
+    },
+    {
+        "id": "15",
+        "tenHocSinh": "Trần Thị Thùy Dương",
+        "maHocSinh": "0309",
+        "tongDiem": 81,
+        "tongHeSo": null,
+        "diemTrungBinh": 1.153,
+        "chiTiet": [
+            {
+                "stt": "2 LR",
+                "noiDung": "Chấn đổ moi",
+                "diem": 10,
+                "heSo": 100,
+                "tyLe": 0.42
+            },
+            {
+                "stt": "9 TS",
+                "noiDung": "Chấn lộn 2 canh túi túi hậu",
+                "diem": 31,
+                "heSo": 100,
+                "tyLe": 0.45
+            }
+        ]
+    },
+    {
+        "id": "16",
+        "tenHocSinh": "Vũ Thị Huy",
+        "maHocSinh": "3320",
+        "tongDiem": 61,
+        "tongHeSo": null,
+        "diiem": 0.872,
+        "chiTiet": [
+            {
+                "stt": "7 C",
+                "noiDung": "Chấp sống cạp + gỡ lót viên đấp",
+                "diem": 22,
+                "heSo": 100,
+                "tyLe": 0.32
+            },
+            {
+                "stt": "9 C",
+                "noiDung": "Xen chấn cạp",
+                "diem": 7,
+                "heSo": 100,
+                "tyLe": 0.1
+            },
+            {
+                "stt": "10 C",
+                "noiDung": "Tơ viên + viên cap lót sát",
+                "diem": 14,
+                "heSo": 100,
+                "tyLe": 0.19
+            },
+            {
+                "stt": "11 C",
+                "noiDung": "May viên nhãn vào cạp lót (2 canh)",
+                "diem": 12,
+                "heSo": 100,
+                "tyLe": 0.18
+            },
+            {
+                "stt": "3 C",
+                "noiDung": "Can 1 điểm cạp + bộc tốc tích chính",
+                "diem": 6,
+                "heSo": 100,
+                "tyLe": 0.09
+            }
+        ]
+    },
+    {
+        "id": "17",
+        "tenHocSinh": "Nguyễn Thị Nhật",
+        "maHocSinh": "3318",
+        "tongDiem": 62,
+        "tongHeSo": null,
+        "diemTrungBinh": 0.882,
+        "chiTiet": [
+            {
+                "stt": "13 TS",
+                "noiDung": "Lá 2 ly TS",
+                "diem": 7,
+                "heSo": 100,
+                "tyLe": 0.11
+            },
+            {
+                "stt": "14 TS",
+                "noiDung": "Lá túi hậu sau chấn nganh trệ",
+                "diem": 9,
+                "heSo": 100,
+                "tyLe": 0.13
+            },
+            {
+                "stt": "15 TS",
+                "noiDung": "Lá hoàn chỉnh túi hậu (sau điều)",
+                "diem": 8,
+                "heSo": 100,
+                "tyLe": 0.12
+            },
+            {
+                "stt": "19 TT",
+                "noiDung": "Lá gấp miệng túi chèo + là gấp moi",
+                "diem": 14,
+                "heSo": 100,
+                "tyLe": 0.2
+            },
+            {
+                "stt": "23 TT",
+                "noiDung": "Lá HC lót túi chèo sau điều",
+                "diem": 7,
+                "heSo": 100,
+                "tyLe": 0.1
+            },
+            {
+                "stt": "16 C",
+                "noiDung": "Lá mẹ cạp + Lá lẽ sống cạp + là dấu cạp phải (442)*",
+                "diem": 11,
+                "heSo": 100,
+                "tyLe": 0.15
+            },
+            {
+                "stt": "17 C",
+                "noiDung": "Lá viên cạp lót + là gấp mẹ dấu cạp trái (442) *",
+                "diem": 5,
+                "heSo": 100,
+                "tyLe": 0.07
+            }
+        ]
+    },
+    {
+        "id": "18",
+        "tenHocSinh": "Nguyễn Tuấn Hùng",
+        "maHocSinh": "hung",
+        "tongDiem": 62,
+        "tongHeSo": null,
+        "diemTrungBinh": 0.881,
+        "chiTiet": [
+            {
+                "stt": "12 TT",
+                "noiDung": "Dọ chấn lót túi chèo lót nhỏm",
+                "diem": 18,
+                "heSo": 100,
+                "tyLe": 0.26
+            },
+            {
+                "stt": "4 TT",
+                "noiDung": "Vắt số dẫy moi",
+                "diem": 3,
+                "heSo": 100,
+                "tyLe": 0.04
+            },
+            {
+                "stt": "24 TT",
+                "noiDung": "Vắ số dấp túi chèo nhỏ cong",
+                "diem": 5,
+                "heSo": 100,
+                "tyLe": 0.08
+            },
+            {
+                "stt": "3 LR",
+                "noiDung": "Chấp đóng sau đổ túi hậu",
+                "diem": 22,
+                "heSo": 100,
+                "tyLe": 0.31
+            },
+            {
+                "stt": "1 LR",
+                "noiDung": "Vắt số dấp túi hậu",
+                "diem": 3,
+                "heSo": 100,
+                "tyLe": 0.04
+            },
+            {
+                "stt": "5 TT",
+                "noiDung": "Vắt số dấp túi chèo to cong",
+                "diem": 6,
+                "heSo": 100,
+                "tyLe": 0.08
+            }
+        ]
+    },
+    {
+        "id": "19",
+        "tenHocSinh": "Lương Thị Thủy",
+        "maHocSinh": "3315",
+        "tongDiem": 57,
+        "tongHeSo": null,
+        "diemTrungBinh": 0.818,
+        "chiTiet": [
+            {
+                "stt": "5 C",
+                "noiDung": "Chấy kan cạp cộp giãng ra đúng",
+                "diem": 12,
+                "heSo": 100,
+                "tyLe": 0.17
+            },
+            {
+                "stt": "16 TS",
+                "noiDung": "Mi gấy túi hậu + ghim vủi miệng túi *",
+                "diem": 45,
+                "heSo": 100,
+                "tyLe": 0.65
+            }
+        ]
+    },
+    {
+        "id": "20",
+        "tenHocSinh": "Mai Thị Hồng",
+        "maHocSinh": "0372",
+        "tongDiem": 57,
+        "tongHeSo": null,
+        "diemTrungBinh": 0.815,
+        "chiTiet": [
+            {
+                "stt": "14 TT",
+                "noiDung": "Điều lót túi chèo vải lót nhỏm",
+                "diem": 22,
+                "heSo": 100,
+                "tyLe": 0.31
+            },
+            {
+                "stt": "7 TS",
+                "noiDung": "Tách 2 dấu coi + bấm nganh trệ",
+                "diem": 23,
+                "heSo": 100,
+                "tyLe": 0.32
+            },
+            {
+                "stt": "17 TS",
+                "noiDung": "Nhất chi dấu coi",
+                "diem": 9,
+                "heSo": 100,
+                "tyLe": 0.13
+            },
+            {
+                "stt": "18 TT",
+                "noiDung": "Chấp dấng trước chon số",
+                "diem": 14,
+                "heSo": 100,
+                "tyLe": 0.2
+            }
+        ]
+    },
+    {
+        "id": "21",
+        "tenHocSinh": "Hà Thị Ngọ",
+        "maHocSinh": "1645",
+        "tongDiem": 68,
+        "tongHeSo": null,
+        "diemTrungBinh": 0.965,
+        "chiTiet": [
+            {
+                "stt": "17 TT",
+                "noiDung": "Tra khóa vào của quấn + đặt đỗ moi mi khóa + sang khóa 2 đường (dẫi) + điều moi (chờ lót túi vào trong)",
+                "diem": 41,
+                "heSo": 50,
+                "tyLe": 0.3
+            },
+            {
+                "stt": "17 TT",
+                "noiDung": "Tra khóa vào của quấn + đặt đỗ moi mi khóa + sang khóa 2 đường (dẫi) + điều moi (chờ lót túi vào trong)",
+                "diem": 41,
+                "heSo": 50,
+                "tyLe": 0.3
+            }
+        ]
+    },
+    {
+        "id": "22",
+        "tenHocSinh": "Nguyễn Thị Kim Khanh",
+        "maHocSinh": "3316",
+        "tongDiem": 95,
+        "tongHeSo": null,
+        "diemTrungBinh": 0.592,
+        "chiTiet": [
+            {
+                "stt": "8 TT",
+                "noiDung": "Quay đô moi",
+                "diem": 8,
+                "heSo": 100,
+                "tyLe": 0.12
+            },
+            {
+                "stt": "6 TS",
+                "noiDung": "Ngả cơi túi hậu MLT (dãi lột + cơi) (laze)**",
+                "diem": 50,
+                "heSo": 100,
+                "tyLe": 0.72
+            }
+        ]
+    }
+]
